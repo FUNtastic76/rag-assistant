@@ -1,0 +1,14 @@
+[project]
+name = "rag-assistant"
+version = "0.1.0"
+description = "AI Knowledge Base Assistant"
+readme = "README.md"
+authors = [
+    { name = "Fun", email = "76funtastic@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.2",
+    "pydantic-settings>=2.16.4",
+    "uvicorn[standard]>=0.56.0",
+]
