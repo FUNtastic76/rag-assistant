@@ -27,3 +27,10 @@ class DocumentSummary(BaseModel):
 class DocumentOut(DocumentSummary):
     content: str
     chunks: list[ChunkOut]
+
+class SearchResult(BaseModel):
+    chunk_id: int
+    document_id: int
+    document_title: str
+    chunk_index: int
+    content: str
